@@ -1,0 +1,323 @@
+County,SubCounty,Study_Arm,Variable,Category,n
+Kisumu,Kisumu Central,Intervention,Age group,30–39 years,7
+Kisumu,Kisumu Central,Intervention,Age group,40–49 years,5
+Kisumu,Kisumu Central,Intervention,Education level,Primary,6
+Kisumu,Kisumu Central,Intervention,Education level,Secondary,5
+Kisumu,Kisumu Central,Intervention,Education level,Tertiary,1
+Kisumu,Kisumu Central,Intervention,Household adults,1 adult,1
+Kisumu,Kisumu Central,Intervention,Household adults,2 adults,7
+Kisumu,Kisumu Central,Intervention,Household adults,3 adults,3
+Kisumu,Kisumu Central,Intervention,Household adults,4+ adults,1
+Kisumu,Kisumu Central,Intervention,Marital status,Monogamous married,11
+Kisumu,Kisumu Central,Intervention,Marital status,Separated,1
+Kisumu,Kisumu Central,Intervention,Monthly income (KSh),"10,000–20,000",4
+Kisumu,Kisumu Central,Intervention,Monthly income (KSh),"20,000–30,000",2
+Kisumu,Kisumu Central,Intervention,Monthly income (KSh),"Below 10,000",6
+Kisumu,Kisumu Central,Intervention,Occupation,Employed,3
+Kisumu,Kisumu Central,Intervention,Occupation,Personal business,9
+Kisumu,Kisumu Central,Intervention,Residence type,Rural,1
+Kisumu,Kisumu Central,Intervention,Residence type,Urban,11
+Kisumu,Kisumu Central,Intervention,Sex,Female,7
+Kisumu,Kisumu Central,Intervention,Sex,Male,5
+Kisumu,Kisumu East,Intervention,Age group,30–39 years,14
+Kisumu,Kisumu East,Intervention,Age group,40–49 years,10
+Kisumu,Kisumu East,Intervention,Age group,50–59 years,2
+Kisumu,Kisumu East,Intervention,Age group,60+ years,3
+Kisumu,Kisumu East,Intervention,Age group,<30 years,7
+Kisumu,Kisumu East,Intervention,Education level,None,5
+Kisumu,Kisumu East,Intervention,Education level,Primary,12
+Kisumu,Kisumu East,Intervention,Education level,Secondary,17
+Kisumu,Kisumu East,Intervention,Education level,Tertiary,2
+Kisumu,Kisumu East,Intervention,Household adults,1 adult,5
+Kisumu,Kisumu East,Intervention,Household adults,2 adults,18
+Kisumu,Kisumu East,Intervention,Household adults,3 adults,9
+Kisumu,Kisumu East,Intervention,Household adults,4+ adults,4
+Kisumu,Kisumu East,Intervention,Marital status,Divorced,1
+Kisumu,Kisumu East,Intervention,Marital status,Monogamous married,26
+Kisumu,Kisumu East,Intervention,Marital status,Never married,3
+Kisumu,Kisumu East,Intervention,Marital status,Polygamous married,1
+Kisumu,Kisumu East,Intervention,Marital status,Separated,3
+Kisumu,Kisumu East,Intervention,Marital status,Widowed,2
+Kisumu,Kisumu East,Intervention,Monthly income (KSh),"10,000–20,000",3
+Kisumu,Kisumu East,Intervention,Monthly income (KSh),"Below 10,000",13
+Kisumu,Kisumu East,Intervention,Monthly income (KSh),Do not know,19
+Kisumu,Kisumu East,Intervention,Monthly income (KSh),Refused to state,1
+Kisumu,Kisumu East,Intervention,Occupation,Employed,4
+Kisumu,Kisumu East,Intervention,Occupation,Farmer,2
+Kisumu,Kisumu East,Intervention,Occupation,Not employed,12
+Kisumu,Kisumu East,Intervention,Occupation,Personal business,18
+Kisumu,Kisumu East,Intervention,Residence type,Rural,26
+Kisumu,Kisumu East,Intervention,Residence type,Urban,10
+Kisumu,Kisumu East,Intervention,Sex,Female,21
+Kisumu,Kisumu East,Intervention,Sex,Male,15
+Kisumu,Kisumu West,Control,Age group,30–39 years,12
+Kisumu,Kisumu West,Control,Age group,40–49 years,3
+Kisumu,Kisumu West,Control,Age group,50–59 years,1
+Kisumu,Kisumu West,Control,Age group,60+ years,2
+Kisumu,Kisumu West,Control,Age group,<30 years,6
+Kisumu,Kisumu West,Control,Education level,None,2
+Kisumu,Kisumu West,Control,Education level,Primary,15
+Kisumu,Kisumu West,Control,Education level,Secondary,7
+Kisumu,Kisumu West,Control,Household adults,1 adult,2
+Kisumu,Kisumu West,Control,Household adults,2 adults,12
+Kisumu,Kisumu West,Control,Household adults,3 adults,5
+Kisumu,Kisumu West,Control,Household adults,4+ adults,5
+Kisumu,Kisumu West,Control,Marital status,Monogamous married,14
+Kisumu,Kisumu West,Control,Marital status,Never married,1
+Kisumu,Kisumu West,Control,Marital status,Polygamous married,4
+Kisumu,Kisumu West,Control,Marital status,Separated,1
+Kisumu,Kisumu West,Control,Marital status,Widowed,4
+Kisumu,Kisumu West,Control,Monthly income (KSh),"10,000–20,000",1
+Kisumu,Kisumu West,Control,Monthly income (KSh),"Below 10,000",21
+Kisumu,Kisumu West,Control,Monthly income (KSh),Do not know,2
+Kisumu,Kisumu West,Control,Occupation,Employed,11
+Kisumu,Kisumu West,Control,Occupation,Farmer,1
+Kisumu,Kisumu West,Control,Occupation,Not employed,2
+Kisumu,Kisumu West,Control,Occupation,Personal business,10
+Kisumu,Kisumu West,Control,Residence type,Rural,24
+Kisumu,Kisumu West,Control,Sex,Female,20
+Kisumu,Kisumu West,Control,Sex,Male,4
+Kisumu,Muhoroni,Control,Age group,30–39 years,3
+Kisumu,Muhoroni,Control,Age group,40–49 years,6
+Kisumu,Muhoroni,Control,Age group,50–59 years,3
+Kisumu,Muhoroni,Control,Age group,60+ years,10
+Kisumu,Muhoroni,Control,Age group,<30 years,3
+Kisumu,Muhoroni,Control,Education level,None,10
+Kisumu,Muhoroni,Control,Education level,Primary,10
+Kisumu,Muhoroni,Control,Education level,Secondary,4
+Kisumu,Muhoroni,Control,Education level,Tertiary,1
+Kisumu,Muhoroni,Control,Household adults,1 adult,1
+Kisumu,Muhoroni,Control,Household adults,2 adults,10
+Kisumu,Muhoroni,Control,Household adults,3 adults,3
+Kisumu,Muhoroni,Control,Household adults,4+ adults,11
+Kisumu,Muhoroni,Control,Marital status,Monogamous married,19
+Kisumu,Muhoroni,Control,Marital status,Never married,1
+Kisumu,Muhoroni,Control,Marital status,Polygamous married,3
+Kisumu,Muhoroni,Control,Marital status,Widowed,2
+Kisumu,Muhoroni,Control,Monthly income (KSh),"10,000–20,000",1
+Kisumu,Muhoroni,Control,Monthly income (KSh),"Below 10,000",21
+Kisumu,Muhoroni,Control,Monthly income (KSh),Do not know,3
+Kisumu,Muhoroni,Control,Occupation,Employed,9
+Kisumu,Muhoroni,Control,Occupation,Farmer,8
+Kisumu,Muhoroni,Control,Occupation,Not employed,5
+Kisumu,Muhoroni,Control,Occupation,Personal business,3
+Kisumu,Muhoroni,Control,Residence type,Rural,24
+Kisumu,Muhoroni,Control,Residence type,Urban,1
+Kisumu,Muhoroni,Control,Sex,Female,22
+Kisumu,Muhoroni,Control,Sex,Male,3
+Siaya,Alego Usonga,Control,Age group,30–39 years,4
+Siaya,Alego Usonga,Control,Age group,50–59 years,1
+Siaya,Alego Usonga,Control,Age group,60+ years,1
+Siaya,Alego Usonga,Control,Age group,<30 years,1
+Siaya,Alego Usonga,Control,Education level,Primary,5
+Siaya,Alego Usonga,Control,Education level,Secondary,2
+Siaya,Alego Usonga,Control,Household adults,2 adults,4
+Siaya,Alego Usonga,Control,Household adults,3 adults,1
+Siaya,Alego Usonga,Control,Household adults,4+ adults,2
+Siaya,Alego Usonga,Control,Marital status,Monogamous married,4
+Siaya,Alego Usonga,Control,Marital status,Polygamous married,2
+Siaya,Alego Usonga,Control,Marital status,Separated,1
+Siaya,Alego Usonga,Control,Monthly income (KSh),"Below 10,000",4
+Siaya,Alego Usonga,Control,Monthly income (KSh),Do not know,1
+Siaya,Alego Usonga,Control,Monthly income (KSh),Refused to state,2
+Siaya,Alego Usonga,Control,Occupation,Employed,1
+Siaya,Alego Usonga,Control,Occupation,Farmer,3
+Siaya,Alego Usonga,Control,Occupation,Not employed,2
+Siaya,Alego Usonga,Control,Occupation,Personal business,1
+Siaya,Alego Usonga,Control,Residence type,Rural,7
+Siaya,Alego Usonga,Control,Sex,Female,4
+Siaya,Alego Usonga,Control,Sex,Male,3
+Siaya,Rarieda,Control,Age group,30–39 years,19
+Siaya,Rarieda,Control,Age group,40–49 years,6
+Siaya,Rarieda,Control,Age group,50–59 years,4
+Siaya,Rarieda,Control,Age group,60+ years,10
+Siaya,Rarieda,Control,Age group,<30 years,6
+Siaya,Rarieda,Control,Education level,None,9
+Siaya,Rarieda,Control,Education level,Primary,11
+Siaya,Rarieda,Control,Education level,Secondary,19
+Siaya,Rarieda,Control,Education level,Tertiary,6
+Siaya,Rarieda,Control,Household adults,1 adult,9
+Siaya,Rarieda,Control,Household adults,2 adults,27
+Siaya,Rarieda,Control,Household adults,3 adults,5
+Siaya,Rarieda,Control,Household adults,4+ adults,4
+Siaya,Rarieda,Control,Marital status,Monogamous married,28
+Siaya,Rarieda,Control,Marital status,Never married,1
+Siaya,Rarieda,Control,Marital status,Polygamous married,11
+Siaya,Rarieda,Control,Marital status,Widowed,5
+Siaya,Rarieda,Control,Monthly income (KSh),"10,000–20,000",2
+Siaya,Rarieda,Control,Monthly income (KSh),"20,000–30,000",1
+Siaya,Rarieda,Control,Monthly income (KSh),"Below 10,000",19
+Siaya,Rarieda,Control,Monthly income (KSh),Do not know,19
+Siaya,Rarieda,Control,Monthly income (KSh),Refused to state,4
+Siaya,Rarieda,Control,Occupation,Farmer,23
+Siaya,Rarieda,Control,Occupation,Not employed,20
+Siaya,Rarieda,Control,Occupation,Personal business,2
+Siaya,Rarieda,Control,Residence type,Rural,45
+Siaya,Rarieda,Control,Sex,Female,38
+Siaya,Rarieda,Control,Sex,Male,7
+Siaya,Ugenya,Intervention,Age group,30–39 years,1
+Siaya,Ugenya,Intervention,Age group,40–49 years,2
+Siaya,Ugenya,Intervention,Age group,50–59 years,3
+Siaya,Ugenya,Intervention,Age group,60+ years,8
+Siaya,Ugenya,Intervention,Education level,None,6
+Siaya,Ugenya,Intervention,Education level,Primary,7
+Siaya,Ugenya,Intervention,Education level,Secondary,1
+Siaya,Ugenya,Intervention,Household adults,1 adult,2
+Siaya,Ugenya,Intervention,Household adults,2 adults,7
+Siaya,Ugenya,Intervention,Household adults,3 adults,3
+Siaya,Ugenya,Intervention,Household adults,4+ adults,2
+Siaya,Ugenya,Intervention,Marital status,Widowed,14
+Siaya,Ugenya,Intervention,Monthly income (KSh),"Below 10,000",2
+Siaya,Ugenya,Intervention,Monthly income (KSh),Do not know,9
+Siaya,Ugenya,Intervention,Monthly income (KSh),Refused to state,3
+Siaya,Ugenya,Intervention,Occupation,Farmer,3
+Siaya,Ugenya,Intervention,Occupation,Not employed,11
+Siaya,Ugenya,Intervention,Residence type,Rural,14
+Siaya,Ugenya,Intervention,Sex,Female,14
+Siaya,Ugunja,Intervention,Age group,30–39 years,11
+Siaya,Ugunja,Intervention,Age group,40–49 years,4
+Siaya,Ugunja,Intervention,Age group,50–59 years,11
+Siaya,Ugunja,Intervention,Age group,60+ years,8
+Siaya,Ugunja,Intervention,Age group,<30 years,3
+Siaya,Ugunja,Intervention,Education level,None,8
+Siaya,Ugunja,Intervention,Education level,Primary,20
+Siaya,Ugunja,Intervention,Education level,Secondary,6
+Siaya,Ugunja,Intervention,Education level,Tertiary,3
+Siaya,Ugunja,Intervention,Household adults,1 adult,1
+Siaya,Ugunja,Intervention,Household adults,2 adults,12
+Siaya,Ugunja,Intervention,Household adults,3 adults,8
+Siaya,Ugunja,Intervention,Household adults,4+ adults,16
+Siaya,Ugunja,Intervention,Marital status,Monogamous married,27
+Siaya,Ugunja,Intervention,Marital status,Never married,1
+Siaya,Ugunja,Intervention,Marital status,Polygamous married,2
+Siaya,Ugunja,Intervention,Marital status,Widowed,7
+Siaya,Ugunja,Intervention,Monthly income (KSh),"10,000–20,000",3
+Siaya,Ugunja,Intervention,Monthly income (KSh),"20,000–30,000",2
+Siaya,Ugunja,Intervention,Monthly income (KSh),"Below 10,000",23
+Siaya,Ugunja,Intervention,Monthly income (KSh),Do not know,4
+Siaya,Ugunja,Intervention,Monthly income (KSh),Refused to state,5
+Siaya,Ugunja,Intervention,Occupation,Employed,7
+Siaya,Ugunja,Intervention,Occupation,Farmer,11
+Siaya,Ugunja,Intervention,Occupation,Not employed,13
+Siaya,Ugunja,Intervention,Occupation,Personal business,6
+Siaya,Ugunja,Intervention,Residence type,Rural,37
+Siaya,Ugunja,Intervention,Sex,Female,29
+Siaya,Ugunja,Intervention,Sex,Male,8
+Vihiga,Emuhaya,Intervention,Age group,30–39 years,7
+Vihiga,Emuhaya,Intervention,Age group,40–49 years,7
+Vihiga,Emuhaya,Intervention,Age group,50–59 years,10
+Vihiga,Emuhaya,Intervention,Age group,60+ years,9
+Vihiga,Emuhaya,Intervention,Age group,<30 years,2
+Vihiga,Emuhaya,Intervention,Education level,Primary,14
+Vihiga,Emuhaya,Intervention,Education level,Secondary,17
+Vihiga,Emuhaya,Intervention,Education level,Tertiary,4
+Vihiga,Emuhaya,Intervention,Household adults,1 adult,6
+Vihiga,Emuhaya,Intervention,Household adults,2 adults,8
+Vihiga,Emuhaya,Intervention,Household adults,3 adults,9
+Vihiga,Emuhaya,Intervention,Household adults,4+ adults,12
+Vihiga,Emuhaya,Intervention,Marital status,Divorced,1
+Vihiga,Emuhaya,Intervention,Marital status,Monogamous married,25
+Vihiga,Emuhaya,Intervention,Marital status,Separated,2
+Vihiga,Emuhaya,Intervention,Marital status,Widowed,7
+Vihiga,Emuhaya,Intervention,Monthly income (KSh),"10,000–20,000",3
+Vihiga,Emuhaya,Intervention,Monthly income (KSh),"Below 10,000",30
+Vihiga,Emuhaya,Intervention,Monthly income (KSh),Do not know,2
+Vihiga,Emuhaya,Intervention,Occupation,Employed,3
+Vihiga,Emuhaya,Intervention,Occupation,Farmer,9
+Vihiga,Emuhaya,Intervention,Occupation,Not employed,10
+Vihiga,Emuhaya,Intervention,Occupation,Personal business,13
+Vihiga,Emuhaya,Intervention,Residence type,Rural,35
+Vihiga,Emuhaya,Intervention,Sex,Female,14
+Vihiga,Emuhaya,Intervention,Sex,Male,21
+Vihiga,Hamisi,Intervention,Age group,30–39 years,1
+Vihiga,Hamisi,Intervention,Age group,40–49 years,1
+Vihiga,Hamisi,Intervention,Age group,50–59 years,1
+Vihiga,Hamisi,Intervention,Age group,60+ years,17
+Vihiga,Hamisi,Intervention,Education level,None,8
+Vihiga,Hamisi,Intervention,Education level,Primary,9
+Vihiga,Hamisi,Intervention,Education level,Secondary,3
+Vihiga,Hamisi,Intervention,Household adults,1 adult,9
+Vihiga,Hamisi,Intervention,Household adults,2 adults,2
+Vihiga,Hamisi,Intervention,Household adults,3 adults,9
+Vihiga,Hamisi,Intervention,Marital status,Monogamous married,2
+Vihiga,Hamisi,Intervention,Marital status,Widowed,18
+Vihiga,Hamisi,Intervention,Monthly income (KSh),"Below 10,000",20
+Vihiga,Hamisi,Intervention,Occupation,Farmer,19
+Vihiga,Hamisi,Intervention,Occupation,Not employed,1
+Vihiga,Hamisi,Intervention,Residence type,Rural,20
+Vihiga,Hamisi,Intervention,Sex,Female,20
+Vihiga,Luanda,Control,Age group,30–39 years,5
+Vihiga,Luanda,Control,Age group,40–49 years,1
+Vihiga,Luanda,Control,Age group,50–59 years,8
+Vihiga,Luanda,Control,Age group,60+ years,15
+Vihiga,Luanda,Control,Age group,<30 years,2
+Vihiga,Luanda,Control,Education level,None,6
+Vihiga,Luanda,Control,Education level,Primary,20
+Vihiga,Luanda,Control,Education level,Secondary,4
+Vihiga,Luanda,Control,Education level,Tertiary,1
+Vihiga,Luanda,Control,Household adults,1 adult,10
+Vihiga,Luanda,Control,Household adults,2 adults,7
+Vihiga,Luanda,Control,Household adults,3 adults,4
+Vihiga,Luanda,Control,Household adults,4+ adults,10
+Vihiga,Luanda,Control,Marital status,Divorced,1
+Vihiga,Luanda,Control,Marital status,Monogamous married,9
+Vihiga,Luanda,Control,Marital status,Never married,2
+Vihiga,Luanda,Control,Marital status,Widowed,19
+Vihiga,Luanda,Control,Monthly income (KSh),"20,000–30,000",2
+Vihiga,Luanda,Control,Monthly income (KSh),"Below 10,000",25
+Vihiga,Luanda,Control,Monthly income (KSh),Do not know,3
+Vihiga,Luanda,Control,Monthly income (KSh),Refused to state,1
+Vihiga,Luanda,Control,Occupation,Employed,9
+Vihiga,Luanda,Control,Occupation,Farmer,7
+Vihiga,Luanda,Control,Occupation,Not employed,8
+Vihiga,Luanda,Control,Occupation,Personal business,7
+Vihiga,Luanda,Control,Residence type,Rural,31
+Vihiga,Luanda,Control,Sex,Female,27
+Vihiga,Luanda,Control,Sex,Male,4
+Vihiga,Sabatia,Control,Age group,30–39 years,1
+Vihiga,Sabatia,Control,Age group,40–49 years,6
+Vihiga,Sabatia,Control,Age group,50–59 years,3
+Vihiga,Sabatia,Control,Age group,<30 years,4
+Vihiga,Sabatia,Control,Education level,Primary,6
+Vihiga,Sabatia,Control,Education level,Secondary,6
+Vihiga,Sabatia,Control,Education level,Tertiary,2
+Vihiga,Sabatia,Control,Household adults,1 adult,1
+Vihiga,Sabatia,Control,Household adults,2 adults,5
+Vihiga,Sabatia,Control,Household adults,3 adults,3
+Vihiga,Sabatia,Control,Household adults,4+ adults,5
+Vihiga,Sabatia,Control,Marital status,Monogamous married,9
+Vihiga,Sabatia,Control,Marital status,Never married,3
+Vihiga,Sabatia,Control,Marital status,Widowed,2
+Vihiga,Sabatia,Control,Monthly income (KSh),"10,000–20,000",1
+Vihiga,Sabatia,Control,Monthly income (KSh),"20,000–30,000",1
+Vihiga,Sabatia,Control,Monthly income (KSh),"Below 10,000",7
+Vihiga,Sabatia,Control,Monthly income (KSh),Do not know,5
+Vihiga,Sabatia,Control,Occupation,Employed,1
+Vihiga,Sabatia,Control,Occupation,Farmer,2
+Vihiga,Sabatia,Control,Occupation,Not employed,8
+Vihiga,Sabatia,Control,Occupation,Personal business,3
+Vihiga,Sabatia,Control,Residence type,Rural,14
+Vihiga,Sabatia,Control,Sex,Female,14
+Vihiga,Vihiga,Control,Age group,30–39 years,3
+Vihiga,Vihiga,Control,Age group,40–49 years,3
+Vihiga,Vihiga,Control,Age group,<30 years,9
+Vihiga,Vihiga,Control,Education level,Primary,5
+Vihiga,Vihiga,Control,Education level,Secondary,9
+Vihiga,Vihiga,Control,Education level,Tertiary,1
+Vihiga,Vihiga,Control,Household adults,1 adult,3
+Vihiga,Vihiga,Control,Household adults,2 adults,4
+Vihiga,Vihiga,Control,Household adults,3 adults,1
+Vihiga,Vihiga,Control,Household adults,4+ adults,7
+Vihiga,Vihiga,Control,Marital status,Divorced,1
+Vihiga,Vihiga,Control,Marital status,Monogamous married,6
+Vihiga,Vihiga,Control,Marital status,Never married,7
+Vihiga,Vihiga,Control,Marital status,Separated,1
+Vihiga,Vihiga,Control,Monthly income (KSh),"10,000–20,000",5
+Vihiga,Vihiga,Control,Monthly income (KSh),"Below 10,000",7
+Vihiga,Vihiga,Control,Monthly income (KSh),Do not know,3
+Vihiga,Vihiga,Control,Occupation,Employed,8
+Vihiga,Vihiga,Control,Occupation,Farmer,2
+Vihiga,Vihiga,Control,Occupation,Personal business,5
+Vihiga,Vihiga,Control,Residence type,Rural,14
+Vihiga,Vihiga,Control,Residence type,Urban,1
+Vihiga,Vihiga,Control,Sex,Male,15

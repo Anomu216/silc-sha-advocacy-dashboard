@@ -1,0 +1,40 @@
+County,SubCounty,Study_Arm,Wave,Participants_n,SHA_Registered_n,Reg_and_Paid_n
+Kisumu,Kisumu Central,Intervention,Baseline,12,4,0
+Kisumu,Kisumu Central,Intervention,Endline,12,11,2
+Kisumu,Kisumu Central,Intervention,Midline,11,6,2
+Kisumu,Kisumu East,Intervention,Baseline,36,15,0
+Kisumu,Kisumu East,Intervention,Endline,36,25,10
+Kisumu,Kisumu East,Intervention,Midline,36,16,0
+Kisumu,Kisumu West,Control,Baseline,24,15,0
+Kisumu,Kisumu West,Control,Endline,24,17,1
+Kisumu,Kisumu West,Control,Midline,21,17,4
+Kisumu,Muhoroni,Control,Baseline,25,3,0
+Kisumu,Muhoroni,Control,Endline,25,15,4
+Kisumu,Muhoroni,Control,Midline,25,5,5
+Siaya,Alego Usonga,Control,Baseline,7,4,0
+Siaya,Alego Usonga,Control,Endline,7,5,1
+Siaya,Alego Usonga,Control,Midline,7,4,0
+Siaya,Rarieda,Control,Baseline,45,26,0
+Siaya,Rarieda,Control,Endline,44,41,25
+Siaya,Rarieda,Control,Midline,45,41,32
+Siaya,Ugenya,Intervention,Baseline,14,6,0
+Siaya,Ugenya,Intervention,Endline,14,13,0
+Siaya,Ugenya,Intervention,Midline,14,7,0
+Siaya,Ugunja,Intervention,Baseline,37,15,0
+Siaya,Ugunja,Intervention,Endline,37,27,3
+Siaya,Ugunja,Intervention,Midline,37,17,0
+Vihiga,Emuhaya,Intervention,Baseline,35,10,0
+Vihiga,Emuhaya,Intervention,Endline,35,35,9
+Vihiga,Emuhaya,Intervention,Midline,35,12,0
+Vihiga,Hamisi,Intervention,Baseline,20,2,0
+Vihiga,Hamisi,Intervention,Endline,20,14,3
+Vihiga,Hamisi,Intervention,Midline,20,13,0
+Vihiga,Luanda,Control,Baseline,31,15,0
+Vihiga,Luanda,Control,Endline,31,26,6
+Vihiga,Luanda,Control,Midline,31,22,3
+Vihiga,Sabatia,Control,Baseline,14,1,0
+Vihiga,Sabatia,Control,Endline,14,9,2
+Vihiga,Sabatia,Control,Midline,14,9,0
+Vihiga,Vihiga,Control,Baseline,15,5,0
+Vihiga,Vihiga,Control,Endline,15,13,7
+Vihiga,Vihiga,Control,Midline,15,7,1

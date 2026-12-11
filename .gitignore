@@ -1,0 +1,29 @@
+# ==========================================================
+# STRICT PRIVACY: NEVER COMMIT PARTICIPANT-LEVEL RAW DATA
+# ==========================================================
+*.dta
+*.sav
+*.sas7bdat
+*PHONE LOG*
+*CommCare*
+*raw*
+*participant*
+*.log
+
+# Keep only the clean GIS coordinates file and public_data/ aggregated CSVs
+*.csv
+!public_data/*.csv
+
+*.xlsx
+!SILC_24_Groups_QGIS_Coordinates_v2.xlsx
+
+# Python / OS / IDE artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.DS_Store
+Thumbs.db
+.streamlit/secrets.toml

@@ -1,0 +1,73 @@
+County,SubCounty,SILC_Group_Raw,Study_Arm,Wave,Participants_n,SHA_Registered_n,Reg_and_Paid_n
+Kisumu,Kisumu Central,dunga tuinuane group,Intervention,Baseline,12,4,0
+Kisumu,Kisumu Central,dunga tuinuane group,Intervention,Endline,12,11,2
+Kisumu,Kisumu Central,dunga tuinuane group,Intervention,Midline,11,6,2
+Kisumu,Kisumu East,oriang kite shg,Intervention,Baseline,14,3,0
+Kisumu,Kisumu East,oriang kite shg,Intervention,Endline,14,10,4
+Kisumu,Kisumu East,oriang kite shg,Intervention,Midline,14,3,0
+Kisumu,Kisumu East,rae junction shg,Intervention,Baseline,10,0,0
+Kisumu,Kisumu East,rae junction shg,Intervention,Endline,10,4,4
+Kisumu,Kisumu East,rae junction shg,Intervention,Midline,10,1,0
+Kisumu,Kisumu East,riat youngsters group,Intervention,Baseline,12,12,0
+Kisumu,Kisumu East,riat youngsters group,Intervention,Endline,12,11,2
+Kisumu,Kisumu East,riat youngsters group,Intervention,Midline,12,12,0
+Kisumu,Kisumu West,survivors,Control,Baseline,9,7,0
+Kisumu,Kisumu West,survivors,Control,Endline,9,8,0
+Kisumu,Kisumu West,survivors,Control,Midline,9,8,1
+Kisumu,Kisumu West,wamakre shg,Control,Baseline,15,8,0
+Kisumu,Kisumu West,wamakre shg,Control,Endline,15,9,1
+Kisumu,Kisumu West,wamakre shg,Control,Midline,12,9,3
+Kisumu,Muhoroni,kwe murram group,Control,Baseline,11,2,0
+Kisumu,Muhoroni,kwe murram group,Control,Endline,11,4,1
+Kisumu,Muhoroni,kwe murram group,Control,Midline,11,2,2
+Kisumu,Muhoroni,mor group,Control,Baseline,14,1,0
+Kisumu,Muhoroni,mor group,Control,Endline,14,11,3
+Kisumu,Muhoroni,mor group,Control,Midline,14,3,3
+Siaya,Alego Usonga,passionate disability support group,Control,Baseline,7,4,0
+Siaya,Alego Usonga,passionate disability support group,Control,Endline,7,5,1
+Siaya,Alego Usonga,passionate disability support group,Control,Midline,7,4,0
+Siaya,Rarieda,kanyagilo maji maji group,Control,Baseline,19,11,0
+Siaya,Rarieda,kanyagilo maji maji group,Control,Endline,19,19,16
+Siaya,Rarieda,kanyagilo maji maji group,Control,Midline,19,17,16
+Siaya,Rarieda,ne timni caregivers,Control,Baseline,12,11,0
+Siaya,Rarieda,ne timni caregivers,Control,Endline,11,10,3
+Siaya,Rarieda,ne timni caregivers,Control,Midline,12,11,3
+Siaya,Rarieda,onyono self help group,Control,Baseline,14,4,0
+Siaya,Rarieda,onyono self help group,Control,Endline,14,12,6
+Siaya,Rarieda,onyono self help group,Control,Midline,14,13,13
+Siaya,Ugenya,masasia widow support group,Intervention,Baseline,14,6,0
+Siaya,Ugenya,masasia widow support group,Intervention,Endline,14,13,0
+Siaya,Ugenya,masasia widow support group,Intervention,Midline,14,7,0
+Siaya,Ugunja,kul muoyo,Intervention,Baseline,14,8,0
+Siaya,Ugunja,kul muoyo,Intervention,Endline,14,11,1
+Siaya,Ugunja,kul muoyo,Intervention,Midline,14,8,0
+Siaya,Ugunja,ngop market women group,Intervention,Baseline,14,4,0
+Siaya,Ugunja,ngop market women group,Intervention,Endline,14,12,0
+Siaya,Ugunja,ngop market women group,Intervention,Midline,14,5,0
+Siaya,Ugunja,ugunja kinda e teko,Intervention,Baseline,9,3,0
+Siaya,Ugunja,ugunja kinda e teko,Intervention,Endline,9,4,2
+Siaya,Ugunja,ugunja kinda e teko,Intervention,Midline,9,4,0
+Vihiga,Emuhaya,abakhokoli shg,Intervention,Baseline,14,3,0
+Vihiga,Emuhaya,abakhokoli shg,Intervention,Endline,14,14,5
+Vihiga,Emuhaya,abakhokoli shg,Intervention,Midline,14,4,0
+Vihiga,Emuhaya,khalabana catering shg,Intervention,Baseline,8,5,0
+Vihiga,Emuhaya,khalabana catering shg,Intervention,Endline,8,8,1
+Vihiga,Emuhaya,khalabana catering shg,Intervention,Midline,8,5,0
+Vihiga,Emuhaya,unplugged sucker,Intervention,Baseline,13,2,0
+Vihiga,Emuhaya,unplugged sucker,Intervention,Endline,13,13,3
+Vihiga,Emuhaya,unplugged sucker,Intervention,Midline,13,3,0
+Vihiga,Hamisi,ludodo wajane self help group,Intervention,Baseline,20,2,0
+Vihiga,Hamisi,ludodo wajane self help group,Intervention,Endline,20,14,3
+Vihiga,Hamisi,ludodo wajane self help group,Intervention,Midline,20,13,0
+Vihiga,Luanda,agape shg,Control,Baseline,13,8,0
+Vihiga,Luanda,agape shg,Control,Endline,13,10,4
+Vihiga,Luanda,agape shg,Control,Midline,13,10,1
+Vihiga,Luanda,wajane self help group,Control,Baseline,18,7,0
+Vihiga,Luanda,wajane self help group,Control,Endline,18,16,2
+Vihiga,Luanda,wajane self help group,Control,Midline,18,12,2
+Vihiga,Sabatia,evojo mulembe women's group,Control,Baseline,14,1,0
+Vihiga,Sabatia,evojo mulembe women's group,Control,Endline,14,9,2
+Vihiga,Sabatia,evojo mulembe women's group,Control,Midline,14,9,0
+Vihiga,Vihiga,mwisho wa lami boda boda group,Control,Baseline,15,5,0
+Vihiga,Vihiga,mwisho wa lami boda boda group,Control,Endline,15,13,7
+Vihiga,Vihiga,mwisho wa lami boda boda group,Control,Midline,15,7,1

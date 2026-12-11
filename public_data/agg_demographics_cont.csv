@@ -1,0 +1,77 @@
+Scope,Unit,Study_Arm,Variable,n,Median,Q25,Q75
+Overall,All Counties,Control,Age (years),161,40,31,57
+Overall,All Counties,Control,Household adults,161,2,2,4
+Overall,All Counties,Intervention,Age (years),154,48,38,63
+Overall,All Counties,Intervention,Household adults,154,2,2,3
+Overall,All Counties,Overall,Age (years),315,44,35,60
+Overall,All Counties,Overall,Household adults,315,2,2,3.5
+County,Kisumu,Control,Age (years),49,40,32,58
+County,Kisumu,Control,Household adults,49,2,2,4
+County,Kisumu,Intervention,Age (years),48,38,35,41
+County,Kisumu,Intervention,Household adults,48,2,2,3
+County,Siaya,Control,Age (years),52,38.5,32,54
+County,Siaya,Control,Household adults,52,2,2,2
+County,Siaya,Intervention,Age (years),51,52,38,64
+County,Siaya,Intervention,Household adults,51,3,2,4
+County,Vihiga,Control,Age (years),60,45,29.2,57
+County,Vihiga,Control,Household adults,60,2.5,2,4
+County,Vihiga,Intervention,Age (years),55,57,45,71
+County,Vihiga,Intervention,Household adults,55,3,1,3
+County,Kisumu,Overall,Age (years),97,38,33,48
+County,Kisumu,Overall,Household adults,97,2,2,3
+County,Siaya,Overall,Age (years),103,45,36,60
+County,Siaya,Overall,Household adults,103,2,2,3
+County,Vihiga,Overall,Age (years),115,52,37.5,65.5
+County,Vihiga,Overall,Household adults,115,3,1.5,4
+SubCounty,Alego Usonga,Control,Age (years),7,32,32,45.5
+SubCounty,Alego Usonga,Control,Household adults,7,2,2,3.5
+SubCounty,Emuhaya,Intervention,Age (years),35,51,41,60.5
+SubCounty,Emuhaya,Intervention,Household adults,35,3,2,4
+SubCounty,Hamisi,Intervention,Age (years),20,70.5,64.8,76
+SubCounty,Hamisi,Intervention,Household adults,20,2,0,3
+SubCounty,Kisumu Central,Intervention,Age (years),12,38,35,40.2
+SubCounty,Kisumu Central,Intervention,Household adults,12,2,2,3
+SubCounty,Kisumu East,Intervention,Age (years),36,38,32.5,43.2
+SubCounty,Kisumu East,Intervention,Household adults,36,2,2,3
+SubCounty,Kisumu West,Control,Age (years),24,34,29.5,39.2
+SubCounty,Kisumu West,Control,Household adults,24,2,2,3
+SubCounty,Luanda,Control,Age (years),31,56,47.5,65
+SubCounty,Luanda,Control,Household adults,31,2,1,4
+SubCounty,Muhoroni,Control,Age (years),25,52,42,63
+SubCounty,Muhoroni,Control,Household adults,25,3,2,5
+SubCounty,Rarieda,Control,Age (years),45,39,32,57
+SubCounty,Rarieda,Control,Household adults,45,2,2,2
+SubCounty,Sabatia,Control,Age (years),14,42.5,24,49
+SubCounty,Sabatia,Control,Household adults,14,3,2,4.8
+SubCounty,Ugenya,Intervention,Age (years),14,66.5,53.5,71.5
+SubCounty,Ugenya,Intervention,Household adults,14,2,2,3
+SubCounty,Ugunja,Intervention,Age (years),37,50,37,57
+SubCounty,Ugunja,Intervention,Household adults,37,3,2,4
+SubCounty,Vihiga,Control,Age (years),15,26,23,31.5
+SubCounty,Vihiga,Control,Household adults,15,3,2,5
+SubCounty,Alego Usonga,Overall,Age (years),7,32,32,45.5
+SubCounty,Alego Usonga,Overall,Household adults,7,2,2,3.5
+SubCounty,Emuhaya,Overall,Age (years),35,51,41,60.5
+SubCounty,Emuhaya,Overall,Household adults,35,3,2,4
+SubCounty,Hamisi,Overall,Age (years),20,70.5,64.8,76
+SubCounty,Hamisi,Overall,Household adults,20,2,0,3
+SubCounty,Kisumu Central,Overall,Age (years),12,38,35,40.2
+SubCounty,Kisumu Central,Overall,Household adults,12,2,2,3
+SubCounty,Kisumu East,Overall,Age (years),36,38,32.5,43.2
+SubCounty,Kisumu East,Overall,Household adults,36,2,2,3
+SubCounty,Kisumu West,Overall,Age (years),24,34,29.5,39.2
+SubCounty,Kisumu West,Overall,Household adults,24,2,2,3
+SubCounty,Luanda,Overall,Age (years),31,56,47.5,65
+SubCounty,Luanda,Overall,Household adults,31,2,1,4
+SubCounty,Muhoroni,Overall,Age (years),25,52,42,63
+SubCounty,Muhoroni,Overall,Household adults,25,3,2,5
+SubCounty,Rarieda,Overall,Age (years),45,39,32,57
+SubCounty,Rarieda,Overall,Household adults,45,2,2,2
+SubCounty,Sabatia,Overall,Age (years),14,42.5,24,49
+SubCounty,Sabatia,Overall,Household adults,14,3,2,4.8
+SubCounty,Ugenya,Overall,Age (years),14,66.5,53.5,71.5
+SubCounty,Ugenya,Overall,Household adults,14,2,2,3
+SubCounty,Ugunja,Overall,Age (years),37,50,37,57
+SubCounty,Ugunja,Overall,Household adults,37,3,2,4
+SubCounty,Vihiga,Overall,Age (years),15,26,23,31.5
+SubCounty,Vihiga,Overall,Household adults,15,3,2,5
